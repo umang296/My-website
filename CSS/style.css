@@ -1,0 +1,51 @@
+/* Define styles for website */
+{
+    padding:0px;
+    margin:0px ;
+}
+
+.centralized-vertical{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Define style for header */
+header{
+    background-color: yellow;
+    height: 20vh;
+}
+
+/* Define style for nav */
+nav{
+    background-color: blue;
+    height: 10vh;
+}
+
+nav button{
+    padding:10px;
+    margin:5px;
+}
+
+nav button a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Define style for main */
+main{
+     background-color: white;
+     min-height: 60vh;
+}
+
+/* Define style for footer */
+footer{
+    background-color: yellow;
+    height: 10vh;
+}
+
+footer p{
+    text-align: center;
+    font-weight: bold;
+}
